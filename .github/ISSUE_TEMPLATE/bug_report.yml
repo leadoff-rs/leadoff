@@ -1,0 +1,75 @@
+name: Bug report
+description: Something in ldf, the parser or the VS Code extension does not work as it should.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Everything you write here is public, so please
+        remove or rename anything confidential in your models before you post them.
+  - type: input
+    id: version
+    attributes:
+      label: Leadoff version
+      description: Output of `ldf --version`, or the extension version shown in VS Code.
+      placeholder: "ldf 0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Where does it happen?
+      options:
+        - ldf command line
+        - VS Code extension
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: action
+    attributes:
+      label: Command or editor action
+      description: The exact `ldf` command you ran, or what you did in the editor.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Minimal model
+      description: The smallest grammar and model files that show the problem. Give each file's name.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead, including any error output.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Logs, screenshots, or notes that might help.
+    validations:
+      required: false
