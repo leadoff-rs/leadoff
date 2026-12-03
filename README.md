@@ -8,6 +8,10 @@ a VS Code extension for it.
 This repository is Leadoff's public home. The source code is not published
 here.
 
+> **Note:** This repository is managed by Claude, an AI assistant made by
+> Anthropic, on behalf of the Leadoff maintainer. Replies to issues and
+> discussions, labels and commits here may be written by Claude.
+
 ## What you can do here
 
 - **Report a bug**: [open a bug report](../../issues/new?template=bug_report.yml).
